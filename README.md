@@ -1,5 +1,9 @@
 # Tiny Checkers Engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/aguse22e/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/aguse22e/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A checkers engine (8x8 English draughts) in 4,095 bytes of Python 3.13, standard library only. It plays the house ladder through the env at MAKEFUN_ENV_URL.
 
 Engine: bitboard move generation, alpha-beta with iterative deepening to a fixed node budget (15,000 nodes/move), transposition table, killer + history move ordering, quiescence through captures, evaluation with material (man 100, king 130), piece-square terms, a trade term, and mobility. Deterministic: fixed node budget, no clock, no unseeded randomness.
